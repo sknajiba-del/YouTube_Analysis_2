@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project explores how social media analytics can support product innovation by examining consumer discussions surrounding the **Apple Watch Series 10** and **Samsung Galaxy Watch Ultra**.
+This project is part of my unit Social Media Analytics Assingment 2. It explores how social media analytics can support product innovation by examining consumer discussions surrounding the **Apple Watch Series 10** and **Samsung Galaxy Watch Ultra**.
 
 Building on an initial comparative product analysis, this project takes a deeper look at consumer-generated content collected from YouTube review videos. Rather than relying solely on engagement metrics such as views, likes and comment volumes, the analysis examines the actual content of consumer discussions to identify product preferences, recurring concerns, sentiment patterns and potential innovation opportunities.
 
@@ -10,6 +10,7 @@ Using the Social Media for Open Innovation Implementation Framework proposed by 
 
 The objective was to translate unstructured social media discussions into meaningful consumer insights and actionable product development recommendations.
 
+**Grade: Distinction**
 ## Project Objectives
 
 - Analyse consumer feedback to identify recurring product attributes, preferences and pain points.
